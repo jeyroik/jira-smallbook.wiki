@@ -4,8 +4,13 @@
 
 Проект - это одна из основных сущностей Jira. Чтобы ваша команда начала пользоваться Jira (далее Джира), необходимо создать хотя бы 1 проект.
 
-Для того, чтобы создать новый проект, в верхнем меню выберите пункт `Projects` (Проекты):
+Для того, чтобы создать новый проект
 
-![smiley](http://jira.jeyroik.ru/images/projects__menu.png){:height="36px" width="36px"}
+1. В верхнем меню выберите пункт `Projects` (Проекты):
 
-<img src="http://jira.jeyroik.ru/images/projects__menu.png" width="50%" align="center" alt="Выбор пункта меню Проекты">
+<img src="http://jira.jeyroik.ru/images/projects__menu.png" width="50%" alt="Выбор пункта меню Проекты">
+
+2. В открывшемся списке выберите последний пункт - `Create project` (Создать проект):
+
+<img src="http://jira.jeyroik.ru/images/projects__menu_create.png" alt="Выбор пункта Создать проект" width="50%">
+
