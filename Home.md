@@ -16,13 +16,13 @@
 
 3. В появившемся окне необходимо выбрать тип проекта.
 
-<img src="http://jira.jeyroik.ru/images/projects__template.png" alt="Выбор типа проекта" height="50%">
+<img src="http://jira.jeyroik.ru/images/projects__template.png" alt="Выбор типа проекта" width="50%">
 
 Тип проекта влияет на вид доски для управления задачами по умолчанию. Позже для того же проекта можно будет создать доску другого типа (об этом подробнее читайте в [Доски](https://github.com/jeyroik/jira-smallbook/wiki/Boards)).
 
 4. После выбора типа вам будет представлено краткое описание данного типа и отображён бизнес процесс по умолчанию.
 
-<img src="http://jira.jeyroik.ru/images/projects__type_info.png" alt="Краткая информация по типу проекта" height="50%">
+<img src="http://jira.jeyroik.ru/images/projects__type_info.png" alt="Краткая информация по типу проекта" width="50%">
 
 Если всё понятно и вы уверены, что вам нужен именно этот тип проекта, то жмёте `Select` (Выбрать).
 
