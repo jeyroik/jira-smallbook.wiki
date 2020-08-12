@@ -16,4 +16,4 @@
 
 ### Далее необходимо выбрать тип борда.
 
-<img src="http://jira.jeyroik.ru/images/boards__type.png" alt="Борды - Тип" width="300px">
+<img src="http://jira.jeyroik.ru/images/boards__type.png" alt="Борды - Тип" width="400px">
