@@ -6,4 +6,4 @@
 
 Для того, чтобы создать новый проект, в верхнем меню выберите пункт `Projects` (Проекты):
 
-![Выбор пункта меню "Проекты"](http://jira.jeyroik.ru/images/projects__menu.png)
+![Выбор пункта меню "Проекты"](http://jira.jeyroik.ru/images/projects__menu.png =100х20)
