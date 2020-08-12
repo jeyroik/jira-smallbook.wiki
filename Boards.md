@@ -13,3 +13,7 @@
 ### Во всплывающем окне необходимо выбрать `Create board` (Создать доску).
 
 <img src="http://jira.jeyroik.ru/images/boards__sidebar_create.png" alt="Боковое меню - Борды" width="200px">
+
+### Далее необходимо выбрать тип борда.
+
+<img src="http://jira.jeyroik.ru/images/boards__type.png" alt="Борды - Тип" width="300px">
