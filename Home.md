@@ -37,4 +37,10 @@
 
 После подтверждения базовой информации, проект будет создан, а вы будете перенаправлены на начальный экран проекта, который, как правило, представляет собой бэклог или список задач.
 
+### После того, как проект создан, можно настроить его бизнес процесс (см. [Workflow](https://github.com/jeyroik/jira-smallbook/wiki/Workflow "Перейти к чтению главы про Workflow (Бизнес процесс)")), типы задач и так далее.
+
+<img src="http://jira.jeyroik.ru/images/projects__sidebar_settings.png" alt="Базовая информация по проекту" height="50%">
+
+<img src="http://jira.jeyroik.ru/images/projects__settings_menu.png" alt="Базовая информация по проекту" height="50%">
+
 ## [Читать далее: Борды (Доски)](https://github.com/jeyroik/jira-smallbook/wiki/Boards "Перейти к чтению главы про Борды (Доски)")
