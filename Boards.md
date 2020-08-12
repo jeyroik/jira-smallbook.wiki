@@ -36,11 +36,11 @@
 
 Чтобы настроить отображаемые столбцы, информацию на карточках доски и способ отображения борда, необходимо выбрать пункт `Configure` (Настроить) в меню `Board`
 
-<img src="http://jira.jeyroik.ru/images/boards__cfg_menu.png" alt="Борды - Новый" width="400px">
+<img src="http://jira.jeyroik.ru/images/boards__cfg_menu.png" alt="Борды - Новый" width="500px">
 
 ### В окне настроек борда доступны следующие настройки:
 
-<img src="http://jira.jeyroik.ru/images/boards__cfg.png" alt="Борды - Новый" width="400px">
+<img src="http://jira.jeyroik.ru/images/boards__cfg.png" alt="Борды - Новый">
 
 - General (Основное): базовая информация по доске, можно переименовать борд.
 - Columns (Колонки): можно добавить/удалить колонки, настроить ограничение по количеству задач для колонки, распределить статусы задач по колонкам.
@@ -51,4 +51,4 @@
 - Working days (Рабочие дни): настройка рабочих дней.
 - Issue detail view (Подробно о задаче): настройка детализации по задаче, т.е. полей, которые будут отображаться пли клике по задаче на борде.
 
-<img src="http://jira.jeyroik.ru/images/boards__view.png" alt="Борды - Внешний вид" width="400px">
+<img src="http://jira.jeyroik.ru/images/boards__view.png" alt="Борды - Внешний вид">
