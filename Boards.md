@@ -10,6 +10,6 @@
 
 <img src="http://jira.jeyroik.ru/images/boards__sidebar_select.png" alt="Боковое меню - Борды" width="200px">
 
-Во всплывающем окне необходимо выбрать `Create board` (Создать доску).
+### Во всплывающем окне необходимо выбрать `Create board` (Создать доску).
 
-<img src="http://jira.jeyroik.ru/images/boards__sidebar_create.png" alt="Боковое меню - Борды" width="50%">
+<img src="http://jira.jeyroik.ru/images/boards__sidebar_create.png" alt="Боковое меню - Борды" width="200px">
