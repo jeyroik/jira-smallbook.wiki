@@ -12,5 +12,5 @@
 
 2. В открывшемся списке выберите последний пункт - `Create project` (Создать проект):
 
-<img src="http://jira.jeyroik.ru/images/projects__menu_create.png" alt="Выбор пункта Создать проект" width="50%">
+<img src="http://jira.jeyroik.ru/images/projects__menu_create.png" alt="Выбор пункта Создать проект" height="50%">
 
