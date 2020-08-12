@@ -32,3 +32,5 @@
 <img src="http://jira.jeyroik.ru/images/screen__edit.png" alt="Экраны - Редактирование">
 
 Для экрана можно настроить набор и порядок полей, а также вкладок. Любые изменения применяются автоматически.
+
+### Как подключить экран к переходу можно узнать здесь https://github.com/jeyroik/jira-smallbook/wiki/Workflow.
