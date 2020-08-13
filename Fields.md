@@ -6,10 +6,10 @@
 
 Чтобы добавить новое поле, необходимо зайти в администрирование Jira, пройти в раздел `Issues`, в пункт `Custom fields`.
 
-<img src="https://jira.jeyroik.ru/images/fields.png" alt="Поля">
+<img src="http://jira.jeyroik.ru/images/fields.png" alt="Поля">
 
 В открывшемся окне необходимо выбрать тип поля и заполнить необходимую для данного типа информацию. 
 
-<img src="https://jira.jeyroik.ru/images/fields_types.png" alt="Поля - Типы">
+<img src="http://jira.jeyroik.ru/images/fields_types.png" alt="Поля - Типы">
 
 После этого поле возможно будет добавить на любой экран, как это сделать читайте [здесь](https://github.com/jeyroik/jira-smallbook/wiki/Screens "Перейти к статье Экраны")
