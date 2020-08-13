@@ -59,3 +59,20 @@
 
 <img src="http://jira.jeyroik.ru/images/screens__schema_assoc_choose.png" alt="Экраны - Схемы - Выбор операции">
 
+### Чтобы назначить схему экранов какому-либо типу задач, требуется:
+
+- Зайти в настройки проекта.
+- Перейти в пункт `Screens` (Экраны).
+- В верхнем правом углу нажать на `Actions` и выпадающем меню выбрать `Edit screens`.
+
+<img src="http://jira.jeyroik.ru/images/screens__schema_type_edit.png" alt="Экраны - Схемы - Типы - Редактирование">
+
+На открывшейся странице необходимо нажать на `Associate an issue type with a screen scheme`.
+
+<img src="http://jira.jeyroik.ru/images/screens__schema_type_assoc.png" alt="Экраны - Схемы - Типы - Связь">
+
+Далее необходимо выбрать нужный тип задач и желаемую схему экранов.
+
+<img src="http://jira.jeyroik.ru/images/screens__schema_type_info.png" alt="Экраны - Схемы - Типы - Базовая информация">
+
+Таким образом, в рамках одного проекта для разных типов задач можно настроить разные экраны для одних и тех же переходов (подробнее см. [Workflow](https://github.com/jeyroik/jira-smallbook/wiki/Workflow "Перейти к статье Workflow")).
