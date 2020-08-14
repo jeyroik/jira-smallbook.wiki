@@ -6,11 +6,11 @@
 
 Для того, чтобы создать вебхук, необходимо зайти в администрирование Jira, в раздел `System`, в пункт `Webhooks` и нажать на кнопку `Create a webhook`.
 
-<imgs src="http://jira.jeyroik.ru/images/webhooks__menu.png" alt="Webhooks - Меню">
+<img src="http://jira.jeyroik.ru/images/webhooks__menu.png" alt="Webhooks - Меню">
 
 После этого необходимо ввести базовую информацию, выбрать нужные события и нажать кнопку `Create`.
 
-<imgs src="http://jira.jeyroik.ru/images/webhooks__events.png" alt="Webhooks - Меню">
+<img src="http://jira.jeyroik.ru/images/webhooks__events.png" alt="Webhooks - Меню">
 
 `Примечание`
 
